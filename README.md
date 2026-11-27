@@ -3,8 +3,6 @@
 The goal of this project is to de-cloud LG ThinQ-branded appliances, meaning to communicate with them without using the official LG app and cloud service.
 The project is developed by reverse engineering various components of the ThinQ ecosystem.
 
-Trigger a publish
-
 ## Status
 
 A working version of `rethink-cloud` is now available. This is a service which emulates the cloud part of ThinQ and translates the protocol to
